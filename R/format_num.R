@@ -19,7 +19,9 @@ format_num <- function(x, digits = 3) {
 
 
 format1 <- function(x, digit_no = 3) {
-  if (is.na(x)) {
+  if (is.character(x)) {
+    x
+  } else if (is.na(x)) {
     ""
   } else if(x == 0) {
     round(x, digits = 0)
